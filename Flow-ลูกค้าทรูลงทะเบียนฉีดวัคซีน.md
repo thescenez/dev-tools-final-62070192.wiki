@@ -3,6 +3,7 @@
 * [**User Flow**](#User-Flow)
 * [**Acceptance Test**](#Acceptance-Test)
 * [**Technical**](#Technical)
+* [**Testing strategies**](#Testing-strategies)
 * [**Commit message**](#Commit-message)
 * [**Project management tools**](#Project-management-tools)
 
@@ -38,7 +39,23 @@
 * user (ผู้ใช้ที่ทำการลงทะเบียนวัคซีน)
 * location (สถานที่รับวัคซีน)
 
+# Testing strategies
+### Unit test
+> ใช้ Jest ในการทดสอบ
+* ทุกส่วนต้องเป็นอิสระต่อกัน
+* ทดสอบส่วนเล็ก ๆ ว่าสามารถทำงานได้ไหม
+* ถ้ามีการเชื่อมต่อกับส่วนอื่นทำการ mockup ขึ้นมา
+* ทำ test ในส่วน business logic ด้วย
 
+### Component test
+> ใช้ Jest ในการทดสอบ
+* ในส่วนของ frontend component test จะทำการ mockup api ขึ้นมา เพื่อทำการทดสอบ
+* ในส่วนของ backend component test จะทำการ mockup database ขึ้นมาเพื่อทำการทดสอบ
+* ไม่มีการยุ่งกับ external service
+
+### End-to-End test
+> ใช้ Cypress ในการทดสอบ
+* ทดสอบการทำงานตลอดทั้ง flow ใช้การยิง api จริงและต่อ database จริง
 
 # Commit message
 ### รูปแบบของ commit messages:
