@@ -2,6 +2,7 @@
 
 * [**User Flow**](#User-Flow)
 * [**Acceptance Test**](#Acceptance-Test)
+* [**Technical**](#Technical)
 * [**Commit message**](#Commit-message)
 
 # User Flow
@@ -15,6 +16,28 @@
 
 # Acceptance Test
 > [**https://docs.google.com/spreadsheets/d/1yxzZs1Zi_FCUCY21KnT5fhd9ZWUJEiEEhD9A1gYctsM/edit#gid=0**](https://docs.google.com/spreadsheets/d/1yxzZs1Zi_FCUCY21KnT5fhd9ZWUJEiEEhD9A1gYctsM/edit#gid=0)
+
+# Technical
+<div align='center'><img src='https://github.com/thescenez/dev-tools-final-62070192/blob/main/wiki/technical.png' width='50%'></img></div><br>
+
+### Frontend
+* UI Design
+* Coding - Vue.js
+* Testing - Unit testing & Component testing
+* Deployment - Docker
+
+### Backend
+* Express.js
+* Testing - Unit testing & Component testing
+* Deployment - Docker
+
+### Database
+* MySQL
+> ใช้เป็น RDS ของ AWS เพื่อทำการสร้างดาต้าเบสไว้บน Cloud โดยมีตาราง ดังนี้
+* user (ผู้ใช้ที่ทำการลงทะเบียนวัคซีน)
+* location (สถานที่รับวัคซีน)
+
+
 
 # Commit message
 ### รูปแบบของ commit messages:
