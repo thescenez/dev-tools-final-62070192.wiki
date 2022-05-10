@@ -40,6 +40,32 @@
 * location (สถานที่รับวัคซีน)
 
 # Testing strategies
+## Tools ที่ใช้
+<table>
+<tr align='center'>
+<th>
+</th>
+<th>Frontend</th>
+<th>Backend</th>
+</tr>
+<tr align='center'>
+<th>Unit test</th>
+<td>Jest</td>
+<td>Jest</td>
+</tr>
+<tr align='center'>
+<th>Component test
+</th>
+<td>Jest</td>
+<td>Jest</td>
+</tr>
+<tr align='center'>
+<th>End-to-end test</th>
+<td>Cypress</td>
+<td>Cypress</td>
+</tr>
+</table>
+
 ### Unit test
 > ใช้ Jest ในการทดสอบ
 * ทุกส่วนต้องเป็นอิสระต่อกัน
