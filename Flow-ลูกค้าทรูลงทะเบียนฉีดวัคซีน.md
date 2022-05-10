@@ -1,4 +1,4 @@
-# Flow ลูกค้าทรูลงทะเบียนฉีดวัคซีน
+# Planing & Design
 
 * [**User Flow**](#User-Flow)
 * [**Acceptance Test**](#Acceptance-Test)
